@@ -1,5 +1,5 @@
 import OpenAI from "openai"
-import { getCurrentWeather, getLocation, functions } from "./tools"
+import { functions } from "./tools"
 import { renderNewMessage } from "./dom"
 
 export const openai = new OpenAI({
@@ -7,10 +7,7 @@ export const openai = new OpenAI({
     dangerouslyAllowBrowser: true
 })
 
-const availableFunctions = {
-    getCurrentWeather,
-    getLocation
-}
+
 
 const messages = [
     {
