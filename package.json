@@ -1,6 +1,6 @@
 {
-  "name": "Scrim-s05s17r",
-  "description": "https://scrimba.com/fullstack-path-c0fullstack/~05ux",
+  "name": "First AI Agent",
+  "description": "Alt-Wizard AI Agent",
   "scripts": {
     "start": "vite",
     "dev": "vite",
